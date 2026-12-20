@@ -11,9 +11,9 @@
     ],
     "require": {
         "php": "^8.3",
-        "ibexa/core": "^5.0",
-        "symfony/form": "^7.3",
-        "ibexa/content-forms": "^5.0"
+        "se7enxweb/exponential-platform-dxp-core": "^5.1.4",
+        "se7enxweb/synergy": "~7.4.29",
+        "se7enxweb/content-forms": "^5.0.11.1"
     },
     "replace": {
         "netgen/content-type-list-bundle": "self.version"
